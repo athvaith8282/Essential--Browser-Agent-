@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Essential</title>
+	<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+	<div id="app">
+		<header class="header">
+			<div>Essential</div>
+			<div id="tab-context" class="tab-context" title="Active tab context"></div>
+		</header>
+		<main id="messages" class="messages" aria-live="polite"></main>
+		<div id="status" class="status hidden" aria-hidden="true" aria-live="polite">
+			<span>Processing</span><span class="dots"><span>.</span><span>.</span><span>.</span></span>
+		</div>
+		<form id="chat-form" class="chat-form">
+			<div class="input-wrap">
+				<textarea id="task-input" name="task" placeholder="How can I help?" autocomplete="off" required></textarea>
+			</div>
+			<button type="submit" id="send-btn" aria-label="Send">Send</button>
+		</form>
+	</div>
+	<script src="popup.js"></script>
+</body>
+</html>

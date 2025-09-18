@@ -1,0 +1,2 @@
+CDP_URL = ""
+FLASH_MODE = False

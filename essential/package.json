@@ -1,0 +1,11 @@
+{
+	"name": "essential-extension",
+	"private": true,
+	"version": "0.1.0",
+	"scripts": {
+		"build:icons": "node scripts/build-icons.js"
+	},
+	"devDependencies": {
+		"sharp": "^0.33.4"
+	}
+}
